@@ -1,0 +1,43 @@
+{
+  "bands": {
+    "baseline": {
+      "lo": 0.423,
+      "hi": 2.102,
+      "test_coverage_pct": 81.5
+    },
+    "ets": {
+      "lo": 0.449,
+      "hi": 1.328,
+      "test_coverage_pct": 72.7
+    },
+    "gbm": {
+      "lo": 0.524,
+      "hi": 1.279,
+      "test_coverage_pct": 76.6
+    }
+  },
+  "test_start": "2012-12-04",
+  "test_end": "2012-12-31",
+  "val_start": "2012-11-06",
+  "best": {
+    "lag_set": "full",
+    "use_weather": true,
+    "window_days": null,
+    "num_leaves": 31,
+    "learning_rate": 0.06,
+    "n_estimators": 300,
+    "min_child_samples": 20,
+    "reg_lambda": 0.0,
+    "objective": "poisson",
+    "recency_halflife": null,
+    "downweight_storm": true,
+    "blend_l1": true
+  },
+  "n_estimators": 300,
+  "selected": "gbm",
+  "labels": {
+    "baseline": "Same hour last week (baseline)",
+    "ets": "Holt-Winters, weekly pattern (classical time series)",
+    "gbm": "LightGBM, tuned (calendar + lag + expected weather)"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "confidence_by_level": [
+    {
+      "confidence": "High",
+      "days": 19,
+      "mean_error_pct": 21.0
+    },
+    {
+      "confidence": "Medium",
+      "days": 9,
+      "mean_error_pct": 93.2
+    }
+  ],
+  "leakage_inputs_identical": "28/28 days",
+  "explanation_text_identical_without_future": "28/28 days",
+  "additivity_max_error_rentals": {
+    "gbm": 1.14e-13,
+    "baseline": 1.14e-13
+  },
+  "feature_names_found_in_text": 0,
+  "cited_reasons": [
+    {
+      "model": "baseline",
+      "reason": "recent",
+      "times_cited": 476,
+      "direction_correct_pct": 100.0,
+      "median_size_gap_pct": 0.0
+    },
+    {
+      "model": "gbm",
+      "reason": "daytype",
+      "times_cited": 164,
+      "direction_correct_pct": 100.0,
+      "median_size_gap_pct": 26.5
+    },
+    {
+      "model": "gbm",
+      "reason": "recent",
+      "times_cited": 490,
+      "direction_correct_pct": 100.0,
+      "median_size_gap_pct": 7.9
+    },
+    {
+      "model": "gbm",
+      "reason": "season",
+      "times_cited": 420,
+      "direction_correct_pct": 99.8,
+      "median_size_gap_pct": 24.7
+    },
+    {
+      "model": "gbm",
+      "reason": "weather",
+      "times_cited": 144,
+      "direction_correct_pct": 96.5,
+      "median_size_gap_pct": 35.5
+    }
+  ],
+  "what_if": [
+    {
+      "model": "baseline",
+      "scenario": "colder by 8\u00b0C",
+      "days": 28,
+      "share_moving_down_pct": 0.0,
+      "median_change": 0.0,
+      "largest_abs_change": 0.0
+    },
+    {
+      "model": "baseline",
+      "scenario": "holiday on a working day",
+      "days": 19,
+      "share_moving_down_pct": 0.0,
+      "median_change": 0.0,
+      "largest_abs_change": 0.0
+    },
+    {
+      "model": "baseline",
+      "scenario": "rain or snow",
+      "days": 28,
+      "share_moving_down_pct": 0.0,
+      "median_change": 0.0,
+      "largest_abs_change": 0.0
+    },
+    {
+      "model": "gbm",
+      "scenario": "colder by 8\u00b0C",
+      "days": 28,
+      "share_moving_down_pct": 78.6,
+      "median_change": -90.5,
+      "largest_abs_change": 457.6
+    },
+    {
+      "model": "gbm",
+      "scenario": "holiday on a working day",
+      "days": 19,
+      "share_moving_down_pct": 100.0,
+      "median_change": -362.2,
+      "largest_abs_change": 579.0
+    },
+    {
+      "model": "gbm",
+      "scenario": "rain or snow",
+      "days": 28,
+      "share_moving_down_pct": 67.9,
+      "median_change": -180.5,
+      "largest_abs_change": 715.0
+    }
+  ]
+}

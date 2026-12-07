@@ -1,0 +1,4 @@
+key,model,val_mae,test_mae,test_rmse,seconds_28_days,explainable,test_wape_pct,mae_vs_baseline_pct,selected
+baseline,Same hour last week (baseline),80.29,62.88,110.18,0.1,yes,39.1,0.0,False
+ets,"Holt-Winters, weekly pattern (classical time series)",74.31,62.67,106.55,1.1,no,39.0,-0.3,False
+gbm,"LightGBM, tuned (calendar + lag + expected weather)",45.97,37.1,59.75,66.9,yes,23.1,-41.0,True

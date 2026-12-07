@@ -1,0 +1,7 @@
+model,scenario,days,share_moving_down_pct,median_change,largest_abs_change
+baseline,colder by 8°C,28,0.0,0.0,0.0
+baseline,holiday on a working day,19,0.0,0.0,0.0
+baseline,rain or snow,28,0.0,0.0,0.0
+gbm,colder by 8°C,28,78.6,-90.5,457.6
+gbm,holiday on a working day,19,100.0,-362.2,579.0
+gbm,rain or snow,28,67.9,-180.5,715.0

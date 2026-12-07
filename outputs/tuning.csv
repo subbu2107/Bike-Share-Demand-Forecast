@@ -1,0 +1,2 @@
+setting,value,val_mae,val_rmse,seconds,chosen
+fixed,"{'lag_set': 'full', 'use_weather': True, 'window_days': None, 'num_leaves': 31, 'learning_rate': 0.06, 'n_estimators': 300, 'min_child_samples': 20, 'reg_lambda': 0.0, 'objective': 'poisson', 'recency_halflife': None, 'downweight_storm': True, 'blend_l1': True}",,,,True

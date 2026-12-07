@@ -1,0 +1,6 @@
+model,reason,times_cited,direction_correct_pct,median_size_gap_pct
+baseline,recent,476,100.0,0.0
+gbm,daytype,164,100.0,26.5
+gbm,recent,490,100.0,7.9
+gbm,season,420,99.8,24.7
+gbm,weather,144,96.5,35.5
